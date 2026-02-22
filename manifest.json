@@ -1,0 +1,20 @@
+{
+  "name": "Somali Hope Secondary",
+  "short_name": "Somali Hope",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2f4e85",
+  "theme_color": "#2f4e85",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Muha-Technology/Somali-Hope-Asset/main/Logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/Muha-Technology/Somali-Hope-Asset/main/Logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

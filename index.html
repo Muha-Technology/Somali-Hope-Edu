@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#2f4e85">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Somali Hope Secondary</title>
+
+<style>
+html,body{
+  margin:0;
+  padding:0;
+  height:100%;
+  width:100%;
+  overflow:hidden;
+  font-family:sans-serif;
+  background:#2f4e85;
+}
+
+/* iframe full screen */
+iframe{
+  width:100%;
+  height:100%;
+  border:none;
+}
+
+/* Floating Switch Button */
+.switch-btn{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#ffffff;
+  color:#2f4e85;
+  padding:10px 18px;
+  border-radius:25px;
+  font-size:14px;
+  cursor:pointer;
+  box-shadow:0 4px 12px rgba(0,0,0,0.3);
+  z-index:999;
+  transition:0.2s ease;
+}
+
+.switch-btn:hover{
+  transform:scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<iframe 
+  id="appFrame"
+  src="https://script.google.com/macros/s/AKfycbxmffBm0SmtzXabh4V3Q6kNxVVZCk8tQlwsvtzClCeZDxNdtjU9E4fYChxGDD86bPUy/exec">
+</iframe>
+
+<div class="switch-btn" onclick="switchAccount()">
+Switch Account
+</div>
+
+<script>
+function switchAccount(){
+  const frame = document.getElementById("appFrame");
+
+  // reload only iframe (instant feel)
+  frame.src = frame.src.split("?")[0] + "?v=" + new Date().getTime();
+}
+</script>
+
+</body>
+</html>
